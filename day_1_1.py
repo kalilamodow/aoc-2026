@@ -1,5 +1,7 @@
 """
 december 1, #1
+
+Very explicit. Get the three most common, then multiply each.
 """
 
 from collections import Counter
