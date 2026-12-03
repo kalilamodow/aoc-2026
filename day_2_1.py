@@ -9,7 +9,7 @@ the list takes extra logic (eg. going from G to Y) since it can't go backward.
 with open("input.txt", "r") as file:
     steps = file.read().strip()
 
-WAYS = list("roygbv")
+WAYS: list[str] = list("roygbv")
 
 length = 0
 index = 0
